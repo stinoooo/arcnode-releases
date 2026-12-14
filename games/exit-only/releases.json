@@ -3,6 +3,15 @@
   "gameId": "exit-only",
   "releases": [
     {
+      "version": "0.5.1",
+      "channel": "stable",
+      "releasedAt": "2026-12-14T19:07:53.246Z",
+      "manifest": "games/exit-only/0.5.1/release.json",
+      "manifestSha256": "e07157a7ce2cfa681dd138e9d906f552ceca55bf9ac5b5fac8e2f8c109a6edcc",
+      "title": "Lighter and easier to read",
+      "deprecated": false
+    },
+    {
       "version": "0.5.0",
       "channel": "stable",
       "releasedAt": "2026-10-30T00:52:49.083Z",

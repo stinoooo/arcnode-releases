@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "gameId": "exit-only",
+  "version": "0.5.1",
+  "channel": "stable",
+  "platform": "windows-x64",
+  "releasedAt": "2026-12-14T19:07:53.246Z",
+  "engine": "Godot 4.7",
+  "package": {
+    "url": "https://github.com/stinoooo/arcnode-releases/releases/download/exit-only-0.5.1/exit-only-0.5.1-windows-x64.zip",
+    "size": 58138897,
+    "sha256": "1257ddfbe44fd9f76ce295bbb95a2b558468426cf71ed608a86211188508f98a",
+    "format": "zip"
+  },
+  "files": [
+    {
+      "path": "ExitOnly.exe",
+      "size": 109180928,
+      "sha256": "3e41977164472622f85a700928e9566dddd57838d8368376816ea67f32cd41a2"
+    },
+    {
+      "path": "ExitOnly.pck",
+      "size": 20989332,
+      "sha256": "1113e5a25960a482e259448391967d02d30b64c0076821a9cf90b03f2b602253"
+    },
+    {
+      "path": "arcnode-game-updater.exe",
+      "size": 3037184,
+      "sha256": "2c7d835db7403e75c6014d422903e565a885217d5de1f550cebe10be322e5704"
+    }
+  ],
+  "fileBaseUrl": "https://github.com/stinoooo/arcnode-releases/releases/download/files/",
+  "launch": {
+    "executable": "ExitOnly.exe",
+    "args": []
+  },
+  "userData": [
+    "ExitOnly"
+  ],
+  "totalSize": 133207444,
+  "notes": {
+    "title": "Lighter and easier to read",
+    "highlights": [],
+    "body": "# Lighter and easier to read\n\nA smaller download, a game that rests when you minimize it, and text that is easier to read.\n\n## What's new\n- **A smaller download.** It is about 5 MB smaller, and updates after this one are smaller too.\n- **A minimized game rests.** Minimized, or behind another window you are using, it draws at most 30 frames per second, and a minimized game takes about a third of the processor time it did.\n- **Faster into the chase.** A chase starts a little faster and uses a little less video memory.\n- **Clearer text.** HUD text has a dark outline, so it is easier to read over the sunlit rooftop.\n- **Nothing twice.** The stage name, the combo and the dispatch line no longer show twice at the same time.\n- **See where you are.** Menus show a white ring around what you picked with the keyboard or a gamepad.\n- **Larger labels.** \"CAR CONDITION\" and the gadget names in a chase are easier to read in a small window."
+  }
+}
