@@ -1,11 +1,11 @@
 {
-  "version": "0.1.1",
-  "notes": "The Arcnode mark without the dark square as the app icon, a wider settings column with larger text, and Arcnode named as the installer's company.",
-  "pub_date": "2026-10-30T18:50:20Z",
+  "version": "0.1.2",
+  "notes": "Arcnode Games uses far less memory after a start with Windows, and opens at once from the tray when you closed it in the last 10 minutes. Menus and dialogs open from what you clicked, and starting the launcher right after quitting it no longer makes it close by itself.",
+  "pub_date": "2026-12-14T03:27:50Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTdZWlJDWitjNmowdjVzcWR1U2l3VjYvS25zRDliWnlLVmx4eHZhdjhwd2pKbENBNXJteE4yTElodU9YRS95Q3NXUm5DMUtEbGJUMVVpalE5R3lMSDYzLzNCMGt2L0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzMzg2MjA2CWZpbGU6QXJjbm9kZSBHYW1lc18wLjEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjEKOU10ZjNwR3N1VDd3YnlCTU12RnZCUVhTWGRTa1BsQk9KNEZkdzZNb0JWck1iVGJzc0VTcXdnVnh5d1pRZ2ZQa0ZPaTl5eXFKOVJGcmVBdi9rMGh0Q0E9PQo=",
-      "url": "https://github.com/stinoooo/arcnode-releases/releases/download/launcher-0.1.1/ArcnodeGames_0.1.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTdZWlJDWitjNnJhT0EvWFphMmZ2L0FsZDRnbWtUd3lLY3VuUzlHZ0I3eGRzM01oclBUUzNxSHZXOXlyR3grMkNNZkxwdk0zK2RFTnVhUDduMGpnb1kxdmtmQTZDbFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjE1OTgxCWZpbGU6QXJjbm9kZSBHYW1lc18wLjEuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjIKVlZQcm11UWlGTjA1NjFvbE45Z0lEMVZIR3RmUWtRVjFIV3FhZ3ZCM2o3aXV6RGpta0Y4cGVoMWczQkNwdVNBaTExbjMvMmVLblZGNlFSTXhiVlBiRHc9PQo=",
+      "url": "https://github.com/stinoooo/arcnode-releases/releases/download/launcher-0.1.2/ArcnodeGames_0.1.2_x64-setup.exe"
     }
   }
 }
